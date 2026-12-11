@@ -28,7 +28,7 @@
 
 Se vende personalizada: tu logo, tus colores, los datos que necesites y soporte durante el evento. Ideal para ferias, congresos, cámaras, municipios, clubes y universidades.
 
-<h3 align="center">Pedí tu presupuesto sin cargo: <a href="mailto:[removed]">[removed]</a></h3>
+<h3 align="center">Pedí tu presupuesto sin cargo: <a href="https://www.linkedin.com/in/mat%C3%ADas-ferrero-9a334615/">Matías Ferrero (LinkedIn)</a></h3>
 
 ---
 
